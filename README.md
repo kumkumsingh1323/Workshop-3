@@ -3,7 +3,7 @@
 SmartTask is a full-stack task, calendar, and analytics application built with **FastAPI + SQLite + SQLAlchemy + JWT** on the backend and **React + TypeScript + Tailwind CSS + Axios + Recharts** on the frontend.
 
 Every task mutation, calendar event change, reschedule, deletion, or external Google Calendar edit passes through a **Pending Confirmation** workflow before being committed to the database.
-
+demo link:https://ai.studio/apps/4b137416-246e-492f-a712-6438be9821f4
 ---
 
 ## Run Instructions
