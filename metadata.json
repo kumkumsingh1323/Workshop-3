@@ -1,0 +1,6 @@
+{
+  "name": "SmartTask",
+  "description": "AI-powered task, calendar, and analytics workspace with human-in-the-loop confirmation before every schedule or task mutation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
